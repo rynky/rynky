@@ -29,7 +29,7 @@ https://rkbyte.itch.io/cyber-west-standoff
   
 <!-- VALORANT_START -->
 ```yaml
-Last Online on VALORANT: Dec 27
+Last Online on VALORANT: Dec 28
 Current Rank: Platinum 1
 ```
 <!-- VALORANT_END -->
